@@ -3,7 +3,8 @@ import { defineConfig } from 'vitepress'
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: "Toy-Element",
-  description: "A VitePress Site",
+  description: "仿Element Plus的Vue3组件库",
+  base: "/toy-element/",
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
